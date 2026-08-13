@@ -51,11 +51,11 @@
   <h3>The Challenge</h3>
   <p>An open-ended VR game needs its core economy to feel meaningful — earning currency has to connect clearly to spending it, across two entirely different in-game environments, or the whole progression loop falls apart.</p>
 
-  <h3>Process</h3>
+  <h3>System Architecture</h3>
   <p>Off The Clock is an open-ended VR game built by a team of four. Players earn money by grading papers in a classroom, then spend it at a weapon upgrade shop to power up before heading into combat. The game features a full resource economy, a persistent save system, tiered upgrade progression, and a poke-interactable shop UI.</p>
-  <p>I designed and engineered the <b>complete store and economy system</b> — the backbone of the game's progression loop — contributing 15 story points across 7 features.</p>
+  <p>I designed and engineered the <b>complete store and economy system</b> — the backbone of the game's progression loop — contributing 15 story points across 7 features, entirely in C#.</p>
 
-  <h3>Design Decisions</h3>
+  <h3>Implementation</h3>
   <p><b>Resource Simulation (EconomyManager.cs):</b> built the money system that tracks the player's currency and fires an <code>OnMoneyChanged</code> event whenever it updates. Money is earned by correctly grading papers in the classroom, creating a meaningful loop between the two environments.</p>
   <p><b>Dual HUD Money Display:</b> created two live money displays — one on the classroom monitor, one inside the mech cockpit — both driven by that same economy event, so the player always knows their balance no matter which environment they're in.</p>
   <p><b>Weapon Upgrade Shop:</b> designed the shop where players spend money to increase weapon damage, recalculating total damage from base damage plus all purchased boosts on every purchase, feeding directly into the combat system.</p>
@@ -73,7 +73,7 @@
 <footer>
   <div class="wrap">
     <h2>Let's work together.</h2>
-    <p>Open to product, UX, and analyst roles — and open to relocation.</p>
+    <p>Open to software engineering roles — and open to relocation.</p>
     <div class="hero-actions">
       <a class="btn-pill" href="mailto:Aimeezhang1122@outlook.com">Hire Me</a>
       <a class="btn-ghost" href="https://linkedin.com/in/aimee-zhang1122" target="_blank" rel="noopener">LinkedIn</a>

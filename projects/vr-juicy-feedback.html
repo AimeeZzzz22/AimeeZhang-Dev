@@ -50,13 +50,13 @@
   <h3>The Challenge</h3>
   <p>VR simulations can feel flat without strong sensory feedback — a "juicy" interactive experience needs the physical act of placing an object in the world to feel immediately rewarding, not just functionally correct. The assignment: build an interactive VR simulation as a team of four.</p>
 
-  <h3>Process</h3>
+  <h3>System Architecture</h3>
   <p>By: Talha Coskun, Mireille Tan, Shanmukh Upadhyayula, and me. We built a VR simulation inspired by Plants vs. Zombies, where players fend off waves of zombies through a resource-driven loop — using sunshine to procure defensive plants and strategic enhancements. Core mechanics include Sunflower resource generation, Snowpea offensive combat, projectiles, and persistent buffs like a magnifying glass and watering can for economic and defensive efficiency.</p>
 
-  <h3>Design Decisions</h3>
-  <p>I built the <b>Sunflower and Peashooter</b> as self-contained Unity prefabs — their models, animations, and configurations — as the foundational building blocks of the resource and combat loop.</p>
-  <p>On interaction, I implemented the core <b>VR interaction mechanics</b> for placement: players physically pick up a plant card and place it onto the game grid, snapping into position and activating its behavior. That single interaction is what turns "spending a resource" into something you do with your hands rather than click through a menu.</p>
-  <p>I also focused on the "juice" itself — adding <b>particle effects</b> to plant actions, like pea projectile trails, so every placement and every shot produced visible, satisfying feedback instead of a silent state change.</p>
+  <h3>Implementation</h3>
+  <p>I built the <b>Sunflower and Peashooter</b> as self-contained Unity prefabs in C# — their models, animations, and configurations packaged as reusable, independently spawnable objects — as the foundational building blocks of the resource and combat loop.</p>
+  <p>On interaction, I implemented the core <b>VR interaction mechanics</b> for placement: players physically pick up a plant card and place it onto the game grid, snapping into position and activating its behavior via a grid-alignment and state-triggering script. That single interaction is what turns "spending a resource" into something you do with your hands rather than click through a menu.</p>
+  <p>I also built the <b>particle effect systems</b> for plant actions, like pea projectile trails, so every placement and every shot produced visible, synchronized feedback instead of a silent state change — tying visual polish directly to underlying game state rather than treating it as a cosmetic afterthought.</p>
 
   <h3>Outcome</h3>
   <p>A playable VR defense simulation where resource management, physical plant placement, and reactive visual feedback combine into a real defensive progression loop against waves of zombies.</p>
@@ -68,7 +68,7 @@
 <footer>
   <div class="wrap">
     <h2>Let's work together.</h2>
-    <p>Open to product, UX, and analyst roles — and open to relocation.</p>
+    <p>Open to software engineering roles — and open to relocation.</p>
     <div class="hero-actions">
       <a class="btn-pill" href="mailto:Aimeezhang1122@outlook.com">Hire Me</a>
       <a class="btn-ghost" href="https://linkedin.com/in/aimee-zhang1122" target="_blank" rel="noopener">LinkedIn</a>

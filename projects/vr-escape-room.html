@@ -50,12 +50,12 @@
   <h3>The Challenge</h3>
   <p>Build a physically-interactive VR escape room as a two-person team, where each partner owns an entire themed room end-to-end — without either room's puzzle logic or physical interactions feeling disconnected from the other's.</p>
 
-  <h3>Process</h3>
-  <p>My partner, Shanmukh Upadhyayula, designed a Medieval Fantasy themed room. I designed and built the connecting <b>Ancient Greece themed room</b> from scratch, so that players exploring a richly detailed Grecian environment could solve puzzles embedded in the space itself and escape.</p>
+  <h3>System Architecture</h3>
+  <p>My partner, Shanmukh Upadhyayula, built a Medieval Fantasy themed room. I built the connecting <b>Ancient Greece themed room</b> from scratch as an independent Unity scene, so that players exploring a richly detailed Grecian environment could solve puzzles embedded in the space itself and escape.</p>
 
-  <h3>Design Decisions</h3>
-  <p>I was solely responsible for the Ancient Greece room. That meant <b>Level Design &amp; Art</b> — designing and building the entire environment from scratch, including architecture, props, lighting, and atmosphere — alongside <b>Puzzle Mechanics</b>: authoring every interactive puzzle within the room and the logic that governs how each one triggers, progresses, and resolves.</p>
-  <p>On the technical side, I implemented the <b>VR-native interactions</b> players use to actually solve those puzzles — grabbing and examining objects with physical VR controls rather than menu-driven actions — and designed the <b>UI/UX and win screen</b> that confirms for the player the moment they've successfully completed all puzzles in the room.</p>
+  <h3>Implementation</h3>
+  <p>I was solely responsible for the Ancient Greece room, end to end. That meant building the entire <b>scene</b> from scratch — architecture, props, lighting, and atmosphere — alongside authoring the <b>puzzle logic</b>: the state machine governing how each puzzle triggers, progresses, and resolves as players interact with objects in the environment.</p>
+  <p>On the interaction layer, I implemented the <b>VR-native interaction scripts</b> players use to actually solve those puzzles — grabbing and examining objects through physical VR controls rather than menu-driven actions — and built the <b>win-condition logic and screen</b> that fires once the puzzle state machine confirms all puzzles in the room are resolved.</p>
 
   <h3>Outcome</h3>
   <p>A working two-room Unity VR escape room with immersive level design, physical VR interactions, and a clear win condition — playable end-to-end.</p>
@@ -67,7 +67,7 @@
 <footer>
   <div class="wrap">
     <h2>Let's work together.</h2>
-    <p>Open to product, UX, and analyst roles — and open to relocation.</p>
+    <p>Open to software engineering roles — and open to relocation.</p>
     <div class="hero-actions">
       <a class="btn-pill" href="mailto:Aimeezhang1122@outlook.com">Hire Me</a>
       <a class="btn-ghost" href="https://linkedin.com/in/aimee-zhang1122" target="_blank" rel="noopener">LinkedIn</a>
