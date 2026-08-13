@@ -53,7 +53,7 @@
 
   <h3>System Architecture</h3>
   <p>Off The Clock is an open-ended VR game built by a team of four. Players earn money by grading papers in a classroom, then spend it at a weapon upgrade shop to power up before heading into combat. The game features a full resource economy, a persistent save system, tiered upgrade progression, and a poke-interactable shop UI.</p>
-  <p>I designed and engineered the <b>complete store and economy system</b> — the backbone of the game's progression loop — contributing 15 story points across 7 features, entirely in C#.</p>
+  <p>I designed and engineered the <b>complete store and economy system</b> — the backbone of the game's progression loop — contributing 7 features, entirely in C#.</p>
 
   <h3>Implementation</h3>
   <p><b>Resource Simulation (EconomyManager.cs):</b> built the money system that tracks the player's currency and fires an <code>OnMoneyChanged</code> event whenever it updates. Money is earned by correctly grading papers in the classroom, creating a meaningful loop between the two environments.</p>
@@ -64,7 +64,7 @@
   <p><b>Poke-Interactable Shop UI:</b> implemented the shop's VR poke-interactable buttons — left arrow, right arrow, and buy — using XRSimpleInteractable and XRPokeFilter, each with a correctly configured box collider for front-facing poke detection.</p>
 
   <h3>Outcome</h3>
-  <p>A complete, working resource economy — 15 story points across 7 features — that ties two separate game environments into one coherent progression loop, with persistent saves so progress isn't lost between sessions.</p>
+  <p>A complete, working resource economy — 7 features shipped — that ties two separate game environments into one coherent progression loop, with persistent saves so progress isn't lost between sessions.</p>
 
   <h3>What I'd Bring to a Team</h3>
   <p>Owning the entire economy system taught me to think in systems, not features: every piece — the money event, the dual HUD, the upgrade tiers, the save file — had to stay in sync with every other piece, or the whole progression loop would break. That's the rigor I'd bring to a team: building the kind of interconnected system that keeps working as more features get layered on top of it, not just the one that demos well.</p>
